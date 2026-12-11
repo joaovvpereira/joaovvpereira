@@ -76,15 +76,4 @@ Me chamo João Vitor Pereira dos Santos, tenho 20 anos e sou natural de Santa Ca
 <br/>
 <br/>
 
-### 📊 Estatísticas
 
-<p>
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaovvpereira&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
